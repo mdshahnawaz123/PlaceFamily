@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="PlaceFamily.csproj" Id="c7958f48-cb49-4ffd-bbef-0a1de679b8de">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
